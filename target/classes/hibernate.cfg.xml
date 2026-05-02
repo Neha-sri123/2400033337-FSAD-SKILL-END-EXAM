@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- JDBC Driver -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+
+        <!-- CORRECT database name: fsadendexam (no trailing 's') -->
+        <property name="hibernate.connection.url">
+            jdbc:mysql://localhost:3306/fsadendexams?useSSL=false&amp;serverTimezone=UTC&amp;allowPublicKeyRetrieval=true
+        </property>
+
+        <!-- MySQL Credentials - change password if your MySQL root password is different -->
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">2400033337</property>
+
+        <!-- Hibernate Dialect for MySQL -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+
+        <!-- Auto create/update tables -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Show SQL queries in console -->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- Mapped Entity Class -->
+        <mapping class="com.klef.fsad.exam.Shipment"/>
+
+    </session-factory>
+</hibernate-configuration>
